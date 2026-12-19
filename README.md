@@ -1,4 +1,6 @@
-
+> [!IMPORTANT]
+> All FewohBee images are part of the main [FewohBee Repo](https://github.com/developeregrem/fewohbee) now. **This Repo will be no longer maintained!**
+If you are still using it please update to the latest [fewohbee-dockerized](https://github.com/developeregrem/fewohbee-dockerized) version which is using the new images.
 
 # fewohbee-phpfpm
 
